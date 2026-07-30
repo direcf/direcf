@@ -1,6 +1,6 @@
 ### 안녕하세요, Seung Jun Lee 입니다 👋
 
-AI Engineering을 공부하고 기록합니다. 백엔드에서 출발해 지금은 **Multimodal AI · VLM · Physical AI**로 넘어가는 중이고, 읽은 논문과 시스템을 **"왜 이렇게 진화했는가"**의 흐름으로 정리합니다.
+AI Engineering을 공부하고 기록합니다. 백엔드에서 출발해 지금은 **Multimodal AI · VLM · Physical AI**로 넘어가는 중이고, 읽은 논문과 시스템을 "왜 이렇게 진화했는가"의 흐름으로 정리합니다.
 
 📚 **학습 블로그 → [direcf.github.io](https://direcf.github.io/)**
 > 대표 논문들을 10~15챕터 코스로 해부합니다. 개념 다이어그램 · 실행 가능한 코드 · 산업 관점 평가 포함.
@@ -27,4 +27,4 @@ AI Engineering을 공부하고 기록합니다. 백엔드에서 출발해 지금
 #### 🧭 관심 분야
 `Multimodal / Vision-Language Models` · `Spatial & 3D Reasoning` · `Physical AI / Robotics` · `LLM Post-Training (RLHF/RL)` · `AI Engineering & Agent Systems`
 
-📫 **[github.com/direcf](https://github.com/direcf)** · 🌐 **[direcf.github.io](https://direcf.github.io/)**
+📫 [github.com/direcf](https://github.com/direcf) · 🌐 [direcf.github.io](https://direcf.github.io/)
